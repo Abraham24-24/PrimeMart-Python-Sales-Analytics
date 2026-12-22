@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost
+1,Milo 500g,Beverages,1800.0
+2,Nescafé Classic,Beverages,1500.0
+3,Peak Milk 400g,Dairy,1200.0
+4,Indomie Chicken,Instant Foods,350.0
+5,Golden Morn,Breakfast,900.0
+6,Corn Flakes,Breakfast,2000.0
+7,Sunlight Detergent,Household,700.0
+8,Lux Soap,Personal Care,250.0
+9,Coca-Cola 50cl,Soft Drinks,350.0
+10,Fanta Orange,Soft Drinks,330.0
